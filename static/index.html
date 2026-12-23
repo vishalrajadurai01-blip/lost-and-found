@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Campus Lost and Found</title><link rel="stylesheet" href="/static/style.css"></head><body>
+<h1>Campus Lost and Found</h1><p id="msg" role="status"></p>
+<form id="auth"><label>Email <input name="email" type="email" required></label><label>Password (10+ characters) <input name="password" type="password" minlength="10" required></label><label>Admin code (admin only) <input name="admin_code" type="password"></label><button value="login">Sign in</button> <button value="register">Create account</button></form>
+<section id="app" hidden><p><span id="who"></span> <button id="logout">Sign out</button></p>
+<form id="entry"><label>I have <select name="kind"><option value="lost">lost</option><option value="found">found</option></select></label><label>Item <input name="item" maxlength="100" required></label><label>Place <input name="place" maxlength="100" required></label><label>Date <input name="day" type="date" required></label><label>How to contact you <input name="contact" maxlength="100" required></label><button>Post item</button></form>
+<label>Search by item or place <input id="search" type="search"></label><ul id="rows"></ul></section><script src="/static/app.js"></script></body></html>

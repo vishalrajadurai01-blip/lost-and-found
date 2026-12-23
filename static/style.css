@@ -1,0 +1,5 @@
+body{font:1.05rem/1.5 system-ui,sans-serif;max-width:40rem;margin:auto;padding:1rem;background:#f5f7fb;color:#14213d}
+label{display:block;margin:.6rem 0}input,select{display:block;width:100%;box-sizing:border-box;padding:.5rem;font:inherit}
+button{font:inherit;padding:.4rem .9rem;margin:.2rem;background:#2747d4;color:#fff;border:0;cursor:pointer}
+ul{list-style:none;padding:0}li{background:#fff;padding:1rem;margin:.8rem 0;border-left:.3rem solid #ffb000;overflow-wrap:anywhere}
+[hidden]{display:none}
